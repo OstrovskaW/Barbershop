@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <title>Барбершоп "Бородинский"</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="https://fonts.googleapis.com/css?family=PT+Sans+Narrow:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/Normalize.css">
+    <link rel="stylesheet" href="css/Style.css">
+  </head>
+  <body>
+   <header class="main-header">
+    <div class="container clearfix">
+      <nav class="main-navigation">
+        <ul>
+          <li class="active"><a href="#">Информация</a></li>
+          <li><a href="#">Новости</a></li>
+          <li><a href="price.html">Прайс-лист</a></li>
+          <li><a href="#">Магазин</a> </li>
+          <li><a href="#">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="user-block">
+        <a class="login" href="#">Вход</a>
+      </div>
+    </div>
+   </header>
+  <main class="container">
+    <div class="index-logo">
+      <img src="img/index-logo.png" width="368" height="204" alt="Барбершоп Островский">
+    </div>
+    <section class="features clearfix">
+      <div class="features-item">
+        <b class="features-name">Быстро</b>
+        <p>Мы делаем свою работу незаметно и вы счастливый обладатель стильной стрижки-минутки!
+        </p>
+      </div>
+      <div class="features-item">
+        <b class="features-name">Круто</b>
+        <p>Забудьте как вы стриглись раньше. Мы сделаем с вас звезду футбола или кино!Во всяком случае внешне.
+        </p>
+      </div>
+      <div class="features-item">
+        <b class="features-name">Дорого</b>
+        <p>Наши мастера профессионали своего дела и не могут стоить дешево. К тому же, разве цена не дает определенный статус?
+        </p>
+      </div>
+    </section>
+    <div class="index-content clearfix">
+      <div class="index-content-left">
+        <h2 class="index-content-title">Новости</h2>
+        <ul class="news-preview">
+          <li>
+            <p> Нам наконец завезли Ягермайстер! Теперь вы можете пропустить стаканчик во время стрижки
+            </p>
+            <time datetime="2026-01-11"> 11 ноября</time>
+          </li>
+          <li>
+            <p>В нашей команде пополнение, Антон Бойчик, обладатель множества титулов и наград пополнил наши стройные ряды
+            </p>
+            <time datetime="2026-11-18">18 ноября</time>
+          </li>
+        </ul>
+        <a href="#" class="btn">Все новости</a>
+      </div>
+      <div class="index-content-right">
+        <div class="gallery">
+          <h2 class="index-content-title">Фотогалерея</h2>
+          <figure class="gallery-content">
+          <a href="#">  <img src="img/photo-1.jpg" width="286" height="164" alt=""> </a>
+          </figure>
+          <button class="btn gallery-prev" disabled>Назад</button>
+          <button class="btn gallery-next">Вперед</button>
+        </div>
+      </div>
+    </div>
+    <div class="index-content clearfix">
+      <div class="index-content-left">
+        <h2 class="index-content-title">Контактная информация</h2>
+        <p>Барбершоп "Островский" <br />
+        Адрес: г. Киев, Б.Хмельницкого, д.19<br /></p>
+        <p>  Телефон: +38 (044) 385 02 78</p>
+        <p>Время работы <br />
+        пн.- пт: с 10:00 до 22:00 <br />
+        сб.- вс: с 10:00 до 19:00 </p>
+        <a class="btn js-open-map" href="#">Как проехать</a>
+        <a class="btn" href="#">Обратная связь</a>
+      </div>
+      <div class="index-content-right">
+        <h2 class="index-content-title">Записаться</h2>
+        <p>Укажите желаемую дату и время и мы свяжемся с вами для подтверждения брони
+        </p>
+        <form class="appointment-form" action="#" method="post">
+          <input type="text" name="date" value="" placeholder="Дата">
+          <input type="text" name="time" value="" placeholder="Время">
+          <input type="text" name="text" value="" placeholder="Ваше имя">
+          <input type="tel" name="phone" value="" placeholder="Телефон">
+          <button class="btn" type="submit">Отправить</button>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="main-footer">
+    <div class="container">
+      <section class="footer-contacts">
+        <p>Барбершоп "Островский" <br />
+        Адрес: г. Киев, Б.Хмельницкого, д.19<br /></p>
+      </section>
+      <section class="footer-social">
+        <p>Давайте дружить!</p>
+        <a class="social-btn social-btn-vk" href="#">Вконтакте</a>
+        <a class="social-btn social-btn-fb" href="#">Фейсбук</a>
+        <a class="social-btn social-btn-inst" href="#">Инстаграм</a>
+      </section>
+      <section class="footer-copyright footer-contacts">
+        <a href="#">Как нас найти?</a> <br>
+        Телефон: +38 (044) 385 02 78</p>
+      </section>
+    </div>
+  </footer>
+  <div class="modal-content">
+    <button class="modal-content-close" type="button"
+    title="Закрыть"> Закрыть</button>
+    <h2 class="modal-content-title">ЛИЧНЫЙ КАБИНЕТ</h2>
+    <p>Введите пожалуйста свой логин и пароль</p>
+    <form class="login-form" action="#" method="post">
+      <input class="icon-user" type="text" name="login" placeholder="Логин">
+      <input class="icon-password" type="password" name="password" placeholder="Пароль">
+      <label class="login-checkbox">
+        <input type="checkbox" name="remember">
+        <span class="checkbox-indicator"></span>
+        Запомните меня
+      </label>
+      <a class="restore" href="#">Я забыл пароль!</a>
+      <button class="btn" type="submit">Войти</button>
+    </form>
+  </div>
+  <div class="modal-content-map">
+    <button class="modal-content-close" type="button" title="Закрыть">Закрыть</button>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2540.7319097332033!2d30.51009427729537!3d50.446094071590935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40d4ce580607ce41%3A0xb12ef8a4f796e2cf!2z0LLRg9C70LjRhtGPINCR0L7Qs9C00LDQvdCwINCl0LzQtdC70YzQvdC40YbRjNC60L7Qs9C-LCAxOSwg0JrQuNGX0LIsINCj0LrRgNCw0ZfQvdCwLCAwMjAwMA!5e0!3m2!1suk!2spl!4v1796149139030!5m2!1suk!2spl" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
+  <div class="modal-overlay">
+
+  </div>
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.3/umd/popper.min.js" integrity="sha384-vFJXuSJphROIrBnz7yo7oB41mKfc8JzQZiCq4NCceLEaO4IHwicKwpJf9c9IpFgh" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.2/js/bootstrap.min.js" integrity="sha384-alpBpkh1PFOepccYVYDB4do5UnbKysX5WZXm3XxPqe5iKTfUKjNkCk9SaVuEZflJ" crossorigin="anonymous"></script>
+    <script src="js/popup.js"></script>
+    <script src="js/map.js"></script>
+</body>
+</html>
